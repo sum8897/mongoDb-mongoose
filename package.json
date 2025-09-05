@@ -1,0 +1,28 @@
+{
+  "name": "mangoose",
+  "version": "1.0.0",
+  "description": "data base connection mongoDb with mongoose package",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sum8897/mongoDb-mongoose.git"
+  },
+  "author": "Ashish chaurasiya",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sum8897/mongoDb-mongoose/issues"
+  },
+  "homepage": "https://github.com/sum8897/mongoDb-mongoose#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "http": "^0.0.1-security",
+    "mongoose": "^8.18.0",
+    "nodemon": "^3.1.10"
+  }
+}
